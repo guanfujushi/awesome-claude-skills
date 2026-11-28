@@ -190,6 +190,8 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [swiftui-design-skill](https://github.com/wholiver/swiftui-design-skill) - SwiftUI 前端设计 skill — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审。支持 Claude Code / Cursor / Codex / OpenCode 等全部 AI agent 平台。 *By [@wholiver](https://github.com/wholiver)*
 - [Pixelbin-Media-Generation](https://github.com/anandpareek-hub/pixelbin-claude-skill) - Generate and edit images & videos with 85+ API portfolio and build visually appealing website pages
 
+- [Guofeng Quote Cards](https://github.com/guanfujushi/guanfu-guofeng-kapian) - Renders classical Chinese quote cards (1080x1440, 3:4) with programmatic ink-wash mountain layouts, five low-saturation themes and deterministic paper-grain texture; pure-standard-library SVG output, optional PNG via Pillow. All README samples are rendered by the engine itself. *By [@guanfujushi](https://github.com/guanfujushi)*
+
 ### Productivity & Organization
 
 - [File Organizer](./file-organizer/) - Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures.
